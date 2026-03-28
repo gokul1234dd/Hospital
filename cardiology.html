@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardiology Department - MediCare Hospital</title>
+    <meta name="description" content="MediCare Cardiology Department offers world-class heart care with advanced diagnostics, expert surgeons, and compassionate treatment.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css?v=4.0">
+</head>
+<body>
+
+    <!-- Header -->
+    <header id="header" class="header">
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-notes-medical"></i> Medi<span>Care</span>
+            </a>
+            <nav class="nav">
+                <ul class="nav-links">
+                    <li><a href="index.html#hero">Home</a></li>
+                    <li class="dropdown">
+                        <a href="index.html#services">Services <i class="fa-solid fa-chevron-down" style="font-size: 0.8em; margin-left: 5px;"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="cardiology.html">Cardiology</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="index.html#about">About Us</a></li>
+                    <li><a href="index.html#doctors">Doctors</a></li>
+                    <li><a href="#appointment">Appointment</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="#appointment" class="btn btn-primary">Book Appointment</a>
+                <button class="mobile-menu-btn" id="mobile-menu-btn">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav-overlay" id="mobile-nav-overlay">
+        <button class="close-menu-btn" id="close-menu-btn"><i class="fa-solid fa-xmark"></i></button>
+        <ul class="mobile-nav-links">
+            <li><a href="index.html#hero">Home</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="cardiology.html" style="padding-left: 20px; font-size: 1.1rem; color: var(--primary);"><i class="fa-solid fa-minus" style="margin-right: 10px; font-size:0.8rem;"></i>Cardiology</a></li>
+            <li><a href="index.html#about">About Us</a></li>
+            <li><a href="index.html#doctors">Doctors</a></li>
+            <li><a href="#appointment">Appointment</a></li>
+            <li><a href="#appointment" class="btn btn-primary" style="margin-top: 1rem; width: fit-content;">Book Appointment</a></li>
+        </ul>
+    </div>
+
+    <!-- Service Page Hero -->
+    <section class="page-hero" style="background: url('https://images.unsplash.com/photo-1628348068343-c6a848d2b6dd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat; position: relative; min-height: 40vh; display: flex; align-items: center; justify-content: center;">
+        <div class="hero-overlay" style="position: absolute; top:0; left:0; width:100%; height:100%; background: linear-gradient(90deg, rgba(15, 23, 42, 0.9) 0%, rgba(15, 23, 42, 0.4) 100%); z-index:1;"></div>
+        <div class="container" style="position: relative; z-index: 10; text-align: center; color: white;">
+            <h1 style="font-size: 3.5rem; margin-bottom: 15px; letter-spacing: -1px;">Cardiology Department</h1>
+            <p style="font-size: 1.2rem; max-width: 600px; margin: 0 auto; opacity: 0.9;">World-class heart care with advanced diagnostics, expert surgeons, and compassionate treatment.</p>
+        </div>
+    </section>
+
+    <!-- Department Overview -->
+    <section class="section-padding bg-light">
+        <div class="container about-container">
+            <div class="about-content" style="padding-left: 0;">
+                <div class="about-header" style="margin-bottom: 15px;">
+                    <span style="color: var(--primary); font-weight: 700; font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px;">Department Overview</span>
+                    <h2 style="font-size: 2.2rem; color: #1e293b; margin-top: 5px; line-height: 1.2;">Comprehensive Cardiovascular Care</h2>
+                </div>
+                <p class="lead" style="font-size: 1.1rem; color: #334155; font-weight: 500; margin-bottom: 25px;">Our cardiology department is equipped with state-of-the-art technology to diagnose and treat all types of heart conditions.</p>
+                <p style="color: #64748b; margin-bottom: 30px; font-size: 0.95rem; line-height: 1.6;">We specialize in everything from preventative care and routine checkups to complex interventional cardiology and cardiothoracic surgeries. Our multidisciplinary team works closely with patients to ensure they receive personalized care designed to improve long-term heart health.</p>
+                
+                <ul class="feature-list" style="list-style: none; padding: 0;">
+                    <li><i class="fa-solid fa-circle-check"></i> 24/7 Cardiac Emergency</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Advanced Cath Labs</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Non-Invasive Cardiology</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Cardiac Rehabilitation</li>
+                </ul>
+            </div>
+            <div class="about-image">
+                <div class="about-img-wrap" style="box-shadow: none;">
+                    <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Cardiology Equipment" style="width: 100%; display: block; border-radius: var(--radius-lg); box-shadow: var(--shadow-md);">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Services -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-title text-center">
+                <h2>Our Specialized Treatments</h2>
+                <p>We offer a full spectrum of cardiovascular diagnostics and interventions.</p>
+            </div>
+            <div class="services-grid" style="margin-top: 50px;">
+                <!-- Service 1 -->
+                <div class="service-card" style="text-align: center;">
+                    <div class="icon-box" style="margin: 0 auto 25px;">
+                        <i class="fa-solid fa-heart-pulse"></i>
+                    </div>
+                    <h3>Echocardiography</h3>
+                    <p>Advanced ultrasound imaging to assess the heart's function and structures.</p>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card" style="text-align: center;">
+                    <div class="icon-box" style="margin: 0 auto 25px;">
+                        <i class="fa-solid fa-stethoscope"></i>
+                    </div>
+                    <h3>Angiography</h3>
+                    <p>Minimally invasive imaging to check for blocked or narrowed blood vessels.</p>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card" style="text-align: center;">
+                    <div class="icon-box" style="margin: 0 auto 25px;">
+                        <i class="fa-solid fa-truck-medical"></i>
+                    </div>
+                    <h3>Heart Bypass Surgery</h3>
+                    <p>Expert surgical intervention to restore blood flow to your heart muscle.</p>
+                </div>
+                <!-- Service 4 -->
+                <div class="service-card" style="text-align: center;">
+                    <div class="icon-box" style="margin: 0 auto 25px;">
+                        <i class="fa-solid fa-child"></i>
+                    </div>
+                    <h3>Pediatric Cardiology</h3>
+                    <p>Specialized diagnostic and interventional care for congenital heart defects in children.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Specialist -->
+    <section class="section-padding bg-light">
+        <div class="container">
+            <div class="section-title text-center">
+                <h2>Meet Our Lead Cardiologist</h2>
+            </div>
+            <div class="doctors-grid" style="margin-top: 50px; justify-content: center; display: flex;">
+                <!-- Doctor 1 -->
+                <div class="doctor-card" style="max-width: 350px;">
+                    <div class="doctor-img">
+                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Dr. Sarah Johnson">
+                        <div class="doctor-socials">
+                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Sarah Johnson</h3>
+                        <p class="specialty">Chief Cardiologist</p>
+                        <p class="expertise">Expertise: Interventional Cardiology, Heart Failure Management, Echocardiography</p>
+                        <div class="doctor-actions">
+                            <a href="#appointment" class="btn btn-primary">Book a Consultant</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment/Contact Section -->
+    <section id="appointment" class="appointment section-padding">
+        <div class="container">
+            <div class="appointment-wrapper">
+                <div class="appointment-info">
+                    <h2>Book an Appointment</h2>
+                    <p>Don't delay your health. Schedule a visit with our specialists today. Whether it's a routine check-up or a specific concern, we're here for you.</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-item">
+                            <div class="icon"><i class="fa-solid fa-phone"></i></div>
+                            <div>
+                                <h4>Emergency Number</h4>
+                                <p>+1 (800) 123-4567</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <h4>Email Address</h4>
+                                <p>appointments@medicare.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>123 Health Ave, Medical District, NY 10001</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="appointment-form-container">
+                    <form id="appointmentForm" class="appointment-form" onsubmit="event.preventDefault(); alert('Consultant booking received!'); this.reset();">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Full Name" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <input type="email" id="email" placeholder="Email Address" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="phone" placeholder="Phone Number" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <select id="department" required>
+                                    <option value="" disabled>Select Department</option>
+                                    <option value="cardiology" selected>Cardiology</option>
+                                    <option value="neurology">Neurology</option>
+                                    <option value="pediatrics">Pediatrics</option>
+                                    <option value="general">General Checkup</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <input type="date" id="date" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" rows="4" placeholder="Briefly describe your concern (Optional)"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Confirm Appointment</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo footer-logo">
+                    <i class="fa-solid fa-notes-medical"></i> Medi<span>Care</span>
+                </a>
+                <p>Providing world-class healthcare with state-of-the-art facilities and compassionate professionals dedicated to your well-being.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html#hero">Home</a></li>
+                    <li><a href="index.html#services">Our Services</a></li>
+                    <li><a href="index.html#about">About Us</a></li>
+                    <li><a href="#appointment">Book Appointment</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-hours">
+                <h3>Working Hours</h3>
+                <ul>
+                    <li><span>Mon - Fri:</span> <span>8:00 AM - 8:00 PM</span></li>
+                    <li><span>Saturday:</span> <span>9:00 AM - 6:00 PM</span></li>
+                    <li><span>Sunday:</span> <span>Emergency Only</span></li>
+                    <li class="emergency-note"><strong>24/7 Emergency Service Available</strong></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container text-center">
+                <p>&copy; 2026 MediCare Hospital. All Rights Reserved. Designed by <a href="#" style="color: var(--primary-light); font-weight: 600;">6AM Marketing Agency</a>.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
